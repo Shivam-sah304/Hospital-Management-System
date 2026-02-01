@@ -1,0 +1,52 @@
+<html>
+    <head>
+       <style>
+        .signup{
+            padding:10px;
+            border:1px solid pink;
+            border-radius: 10px;
+            float:center;
+            margin-top: 10px;
+        }
+        .formheading{
+            background-color: red;
+            color:azure;
+            padding:4px;
+            text-align: center;
+            }
+        .sub{
+            background-color:blue;
+            padding:7px 40px 7px 40px;
+            color:white;
+            font-weight: bold;
+            float:center;
+            border-radius: 5px;
+
+            }
+        .center{
+            margin-left:auto;
+            margin-right: auto;
+            }
+       </style>
+    </head>
+    <body>
+        <div class="signup">
+            <h1 class="formheading">Add a Patient</h1>
+            <form action="/add" method="Post">
+            <table class="center">
+                <tr><td>Patient Name:</td><td><input type="patientname" name="patientname" required/></td></tr>
+                <tr><td>Address:</td><td><input type="address" name="address" required/></td></tr>
+                <tr><td>Age: </td><td><input type="age" name="age" required/></td></tr>
+                <tr><td>Diseases Name: </td><td><input type="diseasesname" name="diseasesname" required/></td></tr>
+                <tr><td>Admit Date:</td><td><input type="date" name="date" required/></td></tr>
+                <tr><td>Mobile Number:</td><td><input type="tel" id="phone" name="phone"  required></td>
+                <tr><td colspan="2" style="text-align:center">
+                    <input class="sub" type="Submit" value="Submit"/>
+            </table>
+            </form> 
+            
+        </div>
+        
+</form>
+    </body>
+</html>
