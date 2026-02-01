@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <style>
+            .base{
+                background-color: darkcyan;
+                color: brown;
+                font-size: 50;
+                margin-bottom: 20;
+                margin-right: 10;
+                padding: 30px;
+                border:1px solid pink;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 class="base">Welcome to Our Hospital</h1>
+        <p>
+            <a href="{{ url_for('add')}}">Add Patient</a>
+            <br>
+            <a href="{{url_for('show')}}">Show Data</a>
+            <br>
+            <a href="{{url_for('discharge')}}">Discharge</a>
+        </p>
+    </body>
+</html>
