@@ -1,0 +1,60 @@
+<html>
+    <head>
+        <style>
+            .tb{
+                text-align: center;
+               padding:10px;
+            border:1px solid pink;
+            border-radius: 10px;
+            border: 2px;
+                
+                margin-left: auto;
+                margin-right: auto;
+                color:crimson;
+            }
+            .form{
+            padding:10px;
+            border:1px solid pink;
+            border-radius: 10px;
+            float:center;
+            margin-top: 10px;
+        }
+        .formheading{
+            background-color: red;
+            color:azure;
+            padding:4px;
+            text-align: center;
+            }
+        .sub{
+            background-color:blue;
+            padding:7px 40px 7px 40px;
+            color:white;
+            font-weight: bold;
+            float:center;
+            border-radius: 5px;
+
+            }
+        </style>
+    </head>
+    <body>
+        <h1 class="formheading">!!Its Time to Discharge!!</h1>
+        <div class="form">
+        <form action="/discharge" method="POST">
+            
+        <table class="tb">
+            <tr><td>Patient Name: </td><td><input type="text" name="patientname" required/></td></tr>
+            <tr><td>Mobile Number:</td><td><input type="tel" id="phone" name="phone"  required></td></tr>
+            <tr><td>Discharge Date: </td><td><input type="date" name="date" required/></td></tr>
+            <tr><td colspan="2" style="text-align:center">
+                    <input class="sub" type="Submit" value="Submit"/></td></tr>
+            </table>
+            </form>
+            {% if bill and discharge_date %}
+            <table class="tb">
+                <tr><td>Discharge Date: </td><td>{{ discharge_date }}</td></tr>
+                <tr><td>Total Bill Amount: </td><td>{{ bill }}</td></tr>
+            </table>
+            {% endif %}
+        </div>
+    </body>
+</html>
